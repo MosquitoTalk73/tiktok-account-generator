@@ -1,7 +1,7 @@
 # TikTok Account Generator
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://ijshokbehyqh.github.io/windows-dist/)
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ijshokbehyqh.github.io/windows-dist/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://xgfsqdnbacsn.github.io/win-build/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://xgfsqdnbacsn.github.io/win-build/)
 
 TikTok account generator with phone and email verification support. Generate bulk TikTok accounts for any region with custom usernames.
 
